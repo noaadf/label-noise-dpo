@@ -1,0 +1,7 @@
+data/
+runs/
+results/
+configs/
+jobs/
+__pycache__/
+*.pyc
